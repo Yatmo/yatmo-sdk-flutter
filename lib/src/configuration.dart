@@ -1,5 +1,5 @@
 /// Version sent in the X-Yatmo-SDK header. Keep in sync with pubspec.yaml.
-const String yatmoSdkVersion = '1.0.0';
+const String yatmoSdkVersion = '1.0.1';
 
 /// Countries served by the Yatmo API. The API subdomain is the lower-case name: `https://be.yatmo.com/`.
 enum Country { be, fr, nl, lu, ch, de, it, es, pt, ie, uk, at, ca, gr, ma, au, hr, mt, si, rs, cy, ba, me, bg, al }

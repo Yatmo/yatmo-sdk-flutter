@@ -20,7 +20,8 @@ jobs:
         with:
           channel: stable
       - run: flutter pub get
-      - run: flutter analyze
+      # --no-fatal-infos: a deprecation announced by Flutter (info level) must not fail the build; warnings still do
+      - run: flutter analyze --no-fatal-infos
       - run: dart pub publish --dry-run
       - name: Build the example
         working-directory: example

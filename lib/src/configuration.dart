@@ -1,11 +1,11 @@
 /// Version sent in the X-Yatmo-SDK header. Keep in sync with pubspec.yaml.
-const String yatmoSdkVersion = '1.0.1';
+const String yatmoSdkVersion = '1.0.2';
 
 /// Countries served by the Yatmo API. The API subdomain is the lower-case name: `https://be.yatmo.com/`.
-enum Country { be, fr, nl, lu, ch, de, it, es, pt, ie, uk, at, ca, gr, ma, au, hr, mt, si, rs, cy, ba, me, bg, al }
+enum Country { be, fr, nl, lu, ch, de, it, es, pt, ie, uk, at, ca, gr, ma, au, hr, mt, si, rs, cy, ba, me, bg, al, tn, no }
 
 /// Languages accepted by the `language` parameter of the API.
-enum Language { en, fr, nl, de, it, es, pt, ca, zh, hi, ar, ru, ja, el, hr, mt, sl, sr, tr, bs, sq, bg, cnr }
+enum Language { en, fr, nl, de, it, es, pt, ca, zh, hi, ar, ru, ja, el, hr, mt, sl, sr, tr, bs, sq, bg, no, cnr }
 
 /// The seven map styles of the web plugin. [id] is the style id used by the plugin.
 enum YatmoMapStyle {

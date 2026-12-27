@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (2026-12-27)
+
+- Norway (`NO`) and Tunisia (`TN`) added to the supported countries, Norwegian Bokmål (`NO`) to the languages.
+
 ## 1.0.1 (2026-10-10)
 
 - One CDN for every country: POI icon URLs are now `https://beprod-chh6e6e9hhg8bwha.z01.azurefd.net/cdn/<country>/...`
